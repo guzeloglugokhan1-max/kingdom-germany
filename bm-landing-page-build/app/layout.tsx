@@ -3,9 +3,32 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
+  title: 'Buy Business Manager – Verified & Ready to Scale | BuyBusinessManagerOnline',
+  description:
+    'Buy Facebook Business Manager (buy fb bm) accounts built for high-limit scaling. Verified BM5, BM10, BM50, BM100, and BM2500 packages with fast delivery and 24/7 support.',
+  keywords: [
+    'buy business manager',
+    'buy fb bm',
+    'facebook business manager',
+    'verified business manager',
+    'BM5',
+    'BM10',
+    'BM50',
+    'BM100',
+    'BM2500',
+  ],
+  metadataBase: new URL('https://buybusinessmanageronline.com'),
+  alternates: {
+    canonical: '/',
+  },
+  openGraph: {
+    title: 'Buy Business Manager – Verified & Ready to Scale',
+    description:
+      'Verified Facebook Business Manager accounts (BM5 to BM2500) ready to scale your ad campaigns. Fast delivery and 24/7 live support.',
+    url: 'https://buybusinessmanageronline.com',
+    siteName: 'BuyBusinessManagerOnline.com',
+    type: 'website',
+  },
   icons: {
     icon: [
       {
@@ -26,11 +49,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'dark',
+  themeColor: '#0B0B0D',
 }
 
 export default function RootLayout({
@@ -39,8 +59,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className="antialiased">
+    <html lang="en" className="dark">
+      <body className="antialiased bg-[#0B0B0D] text-white">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
