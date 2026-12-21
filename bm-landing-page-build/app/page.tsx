@@ -247,7 +247,7 @@ export default function Page() {
                   <p className="mt-1 text-sm text-zinc-400">{pkg.limit}</p>
                   <p className="mt-3 text-xs leading-relaxed text-zinc-400">{pkg.description}</p>
                   <div className="mt-6 text-4xl font-extrabold text-[#FFD700]">{pkg.price}</div>
-                  <ul className="mt-8 space-y-3 text-sm text-zinc-300">
+<ul className="mt-8 space-y-3 text-sm text-zinc-300">
                     {pkg.features.map((feat) => (
                       <li key={feat} className="flex items-start gap-2.5">
                         <span className="text-[#FFD700]">✓</span>
@@ -257,25 +257,16 @@ export default function Page() {
                   </ul>
                 </div>
                 <div className="mt-8 flex flex-col gap-2.5 sm:flex-row">
-  <OrderButton slug={pkg.slug} name={pkg.name} />
-  <a
-    href={SITE_CONFIG.telegram}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
-  >
-    Contact Now
-  <div className="mt-8 flex flex-col gap-2.5 sm:flex-row">
-  <OrderButton slug={pkg.slug} name={pkg.name} />
-  <a
-    href={SITE_CONFIG.telegram}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
-  >
-    Contact Now
-  </a>
-</div>
+                  <OrderButton slug={pkg.slug} name={pkg.name} />
+                  <a
+                    href={SITE_CONFIG.telegram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
+                  >
+                    Contact Now
+                  </a>
+                </div>
               </div>
             ))}
           </div>
