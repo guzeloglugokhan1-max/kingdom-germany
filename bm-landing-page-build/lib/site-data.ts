@@ -1,10 +1,12 @@
 export const SITE_CONFIG = {
   name: 'BuyBusinessManagerOnline',
   domain: 'https://buybusinessmanageronline.com',
-  telegram: 'https://t.me/ulakadsagency',
-  supportTelegram: 'https://t.me/JhonTheAdvertiser',
+  telegram: 'https://t.me/Socialsantana',
+  supportTelegram: 'https://t.me/Socialsantana',
+  whatsapp: 'https://wa.me/905438367396',
+  pinterest: 'https://t.me/Socialsantana',
   wechat: 'iboprofen59',
-  promoVideoUrl: 'https://geo.dailymotion.com/player.html?video=xc7a13u',
+  promoVideoUrl: '',
 }
 
 export const PARTNERS = [
