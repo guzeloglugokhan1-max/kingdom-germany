@@ -360,7 +360,7 @@ export const FAQS = [
   },
   {
     q: 'How can I contact live support for stock checks or custom orders?',
-    a: 'You can reach our 24/7 desk directly on Telegram (@ulakadsagency) or WeChat (iboprofen59) for live stock, bulk quotes, and onboarding help.',
+    a: 'You can reach our 24/7 desk directly on Telegram (@socialsantana) or WeChat (iboprofen59) for live stock, bulk quotes, and onboarding help.',
   },
   {
     q: 'What happens if an ad account inside my BM gets flagged weeks later?',
