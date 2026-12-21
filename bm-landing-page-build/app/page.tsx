@@ -1,4 +1,14 @@
 import React from 'react'
+import { OrderButton } from '@/components/ui/order-button'
+import {
+  BM_PACKAGES,
+  GOOGLE_ADS_PACKAGES,
+  MONTHLY_RENTAL_PACKAGES,
+  SITE_CONFIG,
+  TESTIMONIALS,
+  TIKTOK_ADS_PACKAGES,
+  WHATSAPP_API_PACKAGES,
+} from '@/lib/site-data'
 import { FloatingSupport } from '@/components/ui/floating-support'
 import { Navbar } from '@/components/ui/navbar'
 import { Footer } from '@/components/ui/footer'
@@ -246,12 +256,17 @@ export default function Page() {
                     ))}
                   </ul>
                 </div>
-                <a
-                  href={SITE_CONFIG.telegram}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-8 block w-full rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#FFD700] py-3.5 text-center text-sm font-bold text-black transition hover:brightness-110"
-                >
+                <div className="mt-8 flex flex-col gap-2.5 sm:flex-row">
+  <OrderButton slug={pkg.slug} name={pkg.name} />
+  <a
+    href={SITE_CONFIG.telegram}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
+  >
+    Contact Now
+  </a>
+</div>
                   Order {pkg.name} Now
                 </a>
               </div>
