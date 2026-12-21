@@ -191,4 +191,107 @@ export default function Page() {
               },
               {
                 title: 'Multi-Pixel & Asset Sharing',
-                desc: 'Easily share pixels, domains, and
+                desc: 'Easily share pixels, domains, and ad accounts across your team without constant bottlenecks.',
+              },
+              {
+                title: 'Replacement Guarantee',
+                desc: 'Protected delivery with prompt replacement support if any initial access issue occurs.',
+              },
+              {
+                title: '24/7 Direct Support',
+                desc: 'Reach our team directly on Telegram or WeChat for quick setup help, bulk orders, and custom tiers.',
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="rounded-xl border border-zinc-800 bg-[#121216] p-6 transition hover:border-[#D4AF37]/40"
+              >
+                <h3 className="text-lg font-bold text-[#FFD700]">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-400">{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section id="reviews" className="border-t border-zinc-800/80 bg-[#0B0B0D] py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <div className="mb-12 text-center">
+            <h2 className="text-3xl font-bold sm:text-4xl">
+              Trusted by <span className="text-[#FFD700]">Scaling Teams</span>
+            </h2>
+            <p className="mt-3 text-zinc-400">
+              Verified feedback from media buyers and agency directors worldwide.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {TESTIMONIALS.map((t) => (
+              <div
+                key={t.name}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-[#121216] p-6 transition hover:border-[#D4AF37]/40"
+              >
+                <div>
+                  <div className="mb-3 flex items-center justify-between text-xs">
+                    <span className="tracking-widest text-[#FFD700]">
+                      {'★'.repeat(t.rating)}
+                    </span>
+                    <span className="rounded bg-zinc-800 px-2 py-0.5 text-zinc-300">
+                      {t.packageUsed}
+                    </span>
+                  </div>
+                  <p className="text-sm leading-relaxed text-zinc-300">&ldquo;{t.quote}&rdquo;</p>
+                </div>
+                <div className="mt-6 border-t border-zinc-800 pt-4">
+                  <div className="font-bold text-[#FFD700]">{t.name}</div>
+                  <div className="text-xs text-zinc-500">{t.role}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Expandable SEO Guides + FAQ */}
+      <FaqSeoSection />
+
+      {/* Final CTA */}
+      <section className="py-20">
+        <div className="mx-auto max-w-4xl px-6 text-center">
+          <div className="rounded-3xl border border-[#D4AF37]/40 bg-gradient-to-b from-[#171510] to-[#0B0B0D] p-12 shadow-2xl shadow-[#D4AF37]/10">
+            <h2 className="text-3xl font-extrabold sm:text-4xl">
+              Ready to Scale Your Campaigns?
+            </h2>
+            <p className="mx-auto mt-4 max-w-xl text-zinc-400">
+              Message our team directly to check live stock for BM5, BM10, BM50, BM100, and
+              BM2500 packages.
+            </p>
+            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <a
+                href={SITE_CONFIG.telegram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#FFD700] px-8 py-4 text-base font-bold text-black transition hover:brightness-110 sm:w-auto"
+              >
+                Order on Telegram
+              </a>
+              <span className="text-sm text-zinc-400">WeChat: {SITE_CONFIG.wechat}</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+
+      {/* Floating Support Button */}
+      <a
+        href={SITE_CONFIG.telegram}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#FFD700] px-5 py-3 text-sm font-bold text-black shadow-xl shadow-black/50 transition hover:scale-105"
+      >
+        <span>24/7 Live Support</span>
+      </a>
+    </div>
+  )
+}
