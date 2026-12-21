@@ -129,6 +129,199 @@ export const BM_PACKAGES = [
     ],
   },
 ]
+export const WHATSAPP_API_PACKAGES = [
+  {
+    name: '2K WhatsApp API',
+    slug: 'wa-api-2k',
+    limit: '2,000 Daily Messages',
+    price: '$195',
+    badge: 'Starter',
+    image: '/images/wa-2k.png',
+    description:
+      'Verified WhatsApp Business API account ready for automated outreach, customer support, and order notifications.',
+    features: [
+      '2,000 Daily Messaging Limit',
+      'Official Business API Integration',
+      'Fast Webhook & CRM Ready',
+      'Clean Approval Status',
+      '24/7 Setup Support Included',
+    ],
+  },
+  {
+    name: '10K WhatsApp API',
+    slug: 'wa-api-10k',
+    limit: '10,000 Daily Messages',
+    price: '$295',
+    badge: 'Popular',
+    image: '/images/wa-10k.png',
+    description:
+      'Built for scaling e-commerce brands and lead-gen teams sending high-volume campaigns and support updates daily.',
+    features: [
+      '10,000 Daily Messaging Limit',
+      'High-Throughput Template Delivery',
+      'Multi-Agent Inbox Compatible',
+      'Verified Sender Profile',
+      'Priority Onboarding Support',
+    ],
+  },
+  {
+    name: 'Unlimited WhatsApp API',
+    slug: 'wa-api-unlimited',
+    limit: 'Unlimited Messaging',
+    price: '$495',
+    badge: 'Enterprise',
+    image: '/images/wa-unlimited.png',
+    description:
+      'Maximum messaging tier with no daily cap for international agencies, call centers, and enterprise automation teams.',
+    features: [
+      'Unlimited Daily Messaging Tier',
+      'Built for Enterprise Volume',
+      'Full API & Chatbot Support',
+      'Priority Delivery & Handover',
+      'Dedicated Account Desk',
+    ],
+  },
+]
+
+export const MONTHLY_RENTAL_PACKAGES = [
+  {
+    name: 'Rental 50',
+    slug: 'rental-50',
+    limit: '50 Ad Accounts • 5 Pages',
+    price: '$195',
+    billing: '/ monthly',
+    badge: 'Starter Rental',
+    image: '/images/rent-50.png',
+    description:
+      'Flexible monthly rental with zero daily spending caps—ideal for growing teams scaling winning offers across multiple ad accounts.',
+    features: [
+      '50 Active Ad Account Slots',
+      'No Daily Spending Limit',
+      '5 Included Facebook Pages',
+      'Clean Infrastructure & Support',
+      'Monthly Renewal Flexibility',
+    ],
+  },
+  {
+    name: 'Rental 100',
+    slug: 'rental-100',
+    limit: '100 Ad Accounts • 5 Pages',
+    price: '$245',
+    billing: '/ monthly',
+    badge: 'Best Value',
+    image: '/images/rent-100.png',
+    description:
+      'Our most popular monthly rental package for active media buying teams and multi-brand performance agencies.',
+    features: [
+      '100 Active Ad Account Slots',
+      'No Daily Spending Limit',
+      '5 Included Facebook Pages',
+      'Fast Replacement Priority',
+      '24/7 Live Agency Support',
+    ],
+  },
+  {
+    name: 'Rental 200',
+    slug: 'rental-200',
+    limit: '200 Ad Accounts • 5 Pages',
+    price: '$295',
+    billing: '/ monthly',
+    badge: 'Agency Scale',
+    image: '/images/rent-200.png',
+    description:
+      'High-volume monthly infrastructure engineered for enterprise desks managing large daily budgets and parallel GEOs.',
+    features: [
+      '200 Active Ad Account Slots',
+      'No Daily Spending Limit',
+      '5 Included Facebook Pages',
+      'Dedicated Account Manager',
+      'Priority 24/7 Telegram Desk',
+    ],
+  },
+]
+
+export const TIKTOK_ADS_PACKAGES = [
+  {
+    name: 'TikTok Verified Account',
+    slug: 'tiktok-verified',
+    limit: 'Advertiser Verified',
+    price: '$99',
+    badge: 'Verified',
+    image: '/images/tiktok-verified.png',
+    description:
+      'Advertiser-verified TikTok Ads account prepared for smooth campaign launches, clean billing setup, and e-commerce scaling.',
+    features: [
+      'Advertiser Verified Status',
+      'Clean Account History',
+      'Ready for Spark & Standard Ads',
+      'Fast Admin Handover',
+      '24/7 Support Included',
+    ],
+  },
+  {
+    name: 'TikTok Aged + Spend History',
+    slug: 'tiktok-aged-spend',
+    limit: 'Old • Verified • Spend History',
+    price: '$199',
+    badge: 'High Trust',
+    image: '/images/tiktok-aged.png',
+    description:
+      'Aged and verified TikTok Ads account carrying prior spend history for higher trust score and stronger campaign stability.',
+    features: [
+      'Aged Account with Spend History',
+      'Fully Advertiser Verified',
+      'Faster Ad Review Turnaround',
+      'Built for Higher Daily Budgets',
+      'Priority Handover & Support',
+    ],
+  },
+]
+
+export const GOOGLE_ADS_PACKAGES = [
+  {
+    name: 'Google Ads Verified',
+    slug: 'google-verified',
+    limit: 'Advertiser & Business Verified',
+    price: '$149',
+    badge: 'Verified',
+    image: '/images/google-verified.png',
+    description:
+      'Both advertiser and business verified Google Ads account ready for Search, Display, Shopping, and YouTube campaigns.',
+    features: [
+      'Advertiser & Business Verified',
+      'Clean Billing & Policy Standing',
+      'Ready for Search & YouTube Ads',
+      'Secure Handover Process',
+      '24/7 Live Support Included',
+    ],
+  },
+  {
+    name: 'Google Ads Aged + Spend',
+    slug: 'google-aged-spend',
+    limit: 'Old • Verified • Spend History',
+    price: '$295',
+    badge: 'High Trust',
+    image: '/images/google-aged.png',
+    description:
+      'Established, verified Google Ads account with real spending history designed for aggressive scaling and competitive keywords.',
+    features: [
+      'Aged Account with Spend History',
+      'Advertiser & Business Verified',
+      'Stronger Trust for High CPCs',
+      'Ideal for Agencies & Lead-Gen',
+      'Dedicated Support Included',
+    ],
+  },
+]
+
+// Tüm ürünleri tek yerde birleştirir (NOWPayments API Route için)
+export const ALL_PRODUCTS = [
+  ...BM_PACKAGES,
+  ...WHATSAPP_API_PACKAGES,
+  ...MONTHLY_RENTAL_PACKAGES,
+  ...TIKTOK_ADS_PACKAGES,
+  ...GOOGLE_ADS_PACKAGES,
+]
 
 export const TESTIMONIALS = [
   {
