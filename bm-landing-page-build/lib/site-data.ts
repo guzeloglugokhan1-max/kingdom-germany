@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   supportTelegram: 'https://t.me/JhonTheAdvertiser',
   wechat: 'iboprofen59',
   // Video linkini attığında burayı değiştireceğiz (YouTube embed veya doğrudan mp4)
-  promoVideoUrl: '',
+  promoVideoUrl: 'https://www.dailymotion.com/embed/video/xc7a13u',
 }
 
 export const PARTNERS = [
