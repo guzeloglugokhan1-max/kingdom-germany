@@ -1,39 +1,23 @@
 'use client'
 
-import React, { useState } from 'react'
+import React from 'react'
+import { ALL_PRODUCTS, SITE_CONFIG } from '@/lib/site-data'
 
 export function OrderButton({ slug, name }: { slug: string; name: string }) {
-  const [loading, setLoading] = useState(false)
+  const product = ALL_PRODUCTS.find((p) => p.slug === slug) as
+    | { paymentUrl?: string }
+    | undefined
 
-  const handleOrder = async () => {
-    setLoading(true)
-    try {
-      const res = await fetch('/api/checkout', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ slug }),
-      })
-      const data = await res.json()
-      if (data.url) {
-        window.location.href = data.url
-      } else {
-        alert(data.error || 'Could not start checkout. Please use Contact Now.')
-      }
-    } catch {
-      alert('Connection error. Please try again or use Contact Now.')
-    } finally {
-      setLoading(false)
-    }
-  }
+  const href = product?.paymentUrl || SITE_CONFIG.telegram
 
   return (
-    <button
-      type="button"
-      onClick={handleOrder}
-      disabled={loading}
-      className="w-full rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#FFD700] py-3.5 text-center text-sm font-bold text-black transition hover:brightness-110 disabled:opacity-60"
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="w-full rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#FFD700] py-3.5 text-center text-sm font-bold text-black transition hover:brightness-110"
     >
-      {loading ? 'Redirecting...' : `Order ${name} Now`}
-    </button>
+      Order {name} Now
+    </a>
   )
 }
