@@ -256,7 +256,7 @@ export default function Page() {
                   </ul>
                 </div>
                 <div className="mt-8 flex flex-col gap-2.5 sm:flex-row">
-                  <OrderButton slug={pkg.slug} name={pkg.name} />
+                  <OrderButton slug={pkg.slug} name={pkg.name} paymentUrl={pkg.paymentUrl} />
                   <a
                     href={SITE_CONFIG.telegram}
                     target="_blank"
@@ -321,7 +321,7 @@ export default function Page() {
                   </ul>
                 </div>
                 <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
-                  <OrderButton slug={pkg.slug} name={pkg.name} />
+                  <OrderButton slug={pkg.slug} name={pkg.name} paymentUrl={pkg.paymentUrl} />
                   <a
                     href={SITE_CONFIG.telegram}
                     target="_blank"
@@ -382,7 +382,7 @@ export default function Page() {
                   </ul>
                 </div>
                 <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
-                  <OrderButton slug={pkg.slug} name={pkg.name} />
+                  <OrderButton slug={pkg.slug} name={pkg.name} paymentUrl={pkg.paymentUrl} />
                   <a
                     href={SITE_CONFIG.telegram}
                     target="_blank"
@@ -432,7 +432,7 @@ export default function Page() {
                   <div className="mt-4 text-2xl font-extrabold text-[#FFD700]">{pkg.price}</div>
                 </div>
                 <div className="mt-6 flex flex-col gap-2">
-                  <OrderButton slug={pkg.slug} name="Now" />
+                  <OrderButton slug={pkg.slug} name="Now" paymentUrl={pkg.paymentUrl} />
                   <a
                     href={SITE_CONFIG.telegram}
                     target="_blank"
