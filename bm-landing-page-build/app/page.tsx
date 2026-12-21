@@ -13,7 +13,6 @@ import { FloatingSupport } from '@/components/ui/floating-support'
 import { Navbar } from '@/components/ui/navbar'
 import { Footer } from '@/components/ui/footer'
 import { FaqSeoSection } from '@/components/ui/faq-seo-section'
-import { BM_PACKAGES, SITE_CONFIG, TESTIMONIALS } from '@/lib/site-data'
 
 const GLOSSARY = [
   {
