@@ -276,6 +276,180 @@ export default function Page() {
       </section>
 
       {/* 6. SIDE-BY-SIDE COMPARISON MATRIX */}
+      {/* MONTHLY RENTAL PACKAGES */}
+      <section id="rentals" className="border-t border-zinc-800/80 bg-[#0F0F12] py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-12 text-center">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#FFD700]">
+              Monthly Subscriptions
+            </span>
+            <h2 className="mt-2 text-3xl font-bold sm:text-4xl">
+              Monthly <span className="text-[#FFD700]">Ad Account Rental</span> Packages
+            </h2>
+            <p className="mt-2 text-sm text-zinc-400">
+              No daily spending limits, multiple ad accounts, and included Facebook Pages.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-3">
+            {MONTHLY_RENTAL_PACKAGES.map((pkg) => (
+              <div
+                key={pkg.slug}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-[#0B0B0D] p-7 transition hover:border-[#D4AF37]/50"
+              >
+                <div>
+                  <img
+                    src={pkg.image}
+                    alt={pkg.name}
+                    className="mb-5 h-40 w-full rounded-xl border border-zinc-800 object-cover"
+                  />
+                  <div className="flex items-center justify-between">
+                    <span className="text-xl font-extrabold text-white">{pkg.name}</span>
+                    <span className="rounded-full bg-[#FFD700] px-3 py-1 text-xs font-semibold text-black">
+                      {pkg.badge}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-sm text-zinc-400">{pkg.limit}</p>
+                  <p className="mt-3 text-xs leading-relaxed text-zinc-400">{pkg.description}</p>
+                  <div className="mt-5 flex items-baseline gap-1">
+                    <span className="text-3xl font-extrabold text-[#FFD700]">{pkg.price}</span>
+                    <span className="text-xs text-zinc-400">{pkg.billing}</span>
+                  </div>
+                  <ul className="mt-6 space-y-2.5 text-sm text-zinc-300">
+                    {pkg.features.map((feat) => (
+                      <li key={feat} className="flex items-start gap-2">
+                        <span className="text-[#FFD700]">✓</span>
+                        <span>{feat}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
+                  <OrderButton slug={pkg.slug} name={pkg.name} />
+                  <a
+                    href={SITE_CONFIG.telegram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
+                  >
+                    Contact Now
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* WHATSAPP API PACKAGES */}
+      <section id="whatsapp-api" className="border-t border-zinc-800/80 py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-12 text-center">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#FFD700]">
+              Messaging Infrastructure
+            </span>
+            <h2 className="mt-2 text-3xl font-bold sm:text-4xl">
+              WhatsApp <span className="text-[#FFD700]">Business API</span> Accounts
+            </h2>
+            <p className="mt-2 text-sm text-zinc-400">
+              High-deliverability API tiers built for automated campaigns and customer support.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-3">
+            {WHATSAPP_API_PACKAGES.map((pkg) => (
+              <div
+                key={pkg.slug}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-[#121216] p-7 transition hover:border-[#D4AF37]/50"
+              >
+                <div>
+                  <img
+                    src={pkg.image}
+                    alt={pkg.name}
+                    className="mb-5 h-40 w-full rounded-xl border border-zinc-800 object-cover"
+                  />
+                  <div className="flex items-center justify-between">
+                    <span className="text-xl font-extrabold text-white">{pkg.name}</span>
+                    <span className="rounded-full bg-[#FFD700] px-3 py-1 text-xs font-semibold text-black">
+                      {pkg.badge}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-sm text-zinc-400">{pkg.limit}</p>
+                  <p className="mt-3 text-xs leading-relaxed text-zinc-400">{pkg.description}</p>
+                  <div className="mt-5 text-3xl font-extrabold text-[#FFD700]">{pkg.price}</div>
+                  <ul className="mt-6 space-y-2.5 text-sm text-zinc-300">
+                    {pkg.features.map((feat) => (
+                      <li key={feat} className="flex items-start gap-2">
+                        <span className="text-[#FFD700]">✓</span>
+                        <span>{feat}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="mt-7 flex flex-col gap-2.5 sm:flex-row">
+                  <OrderButton slug={pkg.slug} name={pkg.name} />
+                  <a
+                    href={SITE_CONFIG.telegram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
+                  >
+                    Contact Now
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* TIKTOK & GOOGLE ADS ACCOUNTS */}
+      <section id="other-platforms" className="border-t border-zinc-800/80 bg-[#0F0F12] py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-12 text-center">
+            <h2 className="text-3xl font-bold sm:text-4xl">
+              TikTok &amp; <span className="text-[#FFD700]">Google Ads</span> Accounts
+            </h2>
+            <p className="mt-2 text-sm text-zinc-400">
+              Verified and aged accounts with spend history for multi-channel scaling.
+            </p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+            {[...TIKTOK_ADS_PACKAGES, ...GOOGLE_ADS_PACKAGES].map((pkg) => (
+              <div
+                key={pkg.slug}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-[#0B0B0D] p-6 transition hover:border-[#D4AF37]/50"
+              >
+                <div>
+                  <img
+                    src={pkg.image}
+                    alt={pkg.name}
+                    className="mb-4 h-36 w-full rounded-xl border border-zinc-800 object-cover"
+                  />
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-base font-extrabold text-white">{pkg.name}</span>
+                    <span className="shrink-0 rounded-full bg-[#FFD700] px-2.5 py-0.5 text-[11px] font-semibold text-black">
+                      {pkg.badge}
+                    </span>
+                  </div>
+                  <p className="mt-1 text-xs text-zinc-400">{pkg.limit}</p>
+                  <p className="mt-2.5 text-xs leading-relaxed text-zinc-400">{pkg.description}</p>
+                  <div className="mt-4 text-2xl font-extrabold text-[#FFD700]">{pkg.price}</div>
+                </div>
+                <div className="mt-6 flex flex-col gap-2">
+                  <OrderButton slug={pkg.slug} name="Now" />
+                  <a
+                    href={SITE_CONFIG.telegram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-2.5 text-center text-xs font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
+                  >
+                    Contact Now
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section id="comparison" className="border-t border-zinc-800/80 bg-[#0F0F12] py-20">
         <div className="mx-auto max-w-6xl px-6">
           <div className="mb-10 text-center">
