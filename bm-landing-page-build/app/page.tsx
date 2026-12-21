@@ -1,4 +1,5 @@
 import React from 'react'
+import { FloatingSupport } from '@/components/ui/floating-support'
 import { Navbar } from '@/components/ui/navbar'
 import { Footer } from '@/components/ui/footer'
 import { FaqSeoSection } from '@/components/ui/faq-seo-section'
@@ -581,7 +582,7 @@ export default function Page() {
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#FFD700] px-5 py-3 text-sm font-bold text-black shadow-xl"
       >
-        24/7 Live Support
+        <FloatingSupport />
       </a>
     </div>
   )
