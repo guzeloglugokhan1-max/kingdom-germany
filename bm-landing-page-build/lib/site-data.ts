@@ -363,25 +363,3 @@ export const FAQS = [
   },
 ]
 
-export const FAQS = [
-  {
-    q: 'How fast will I receive my Business Manager?',
-    a: 'Most BM5, BM10, and BM50 orders are delivered within 5–15 minutes after payment confirmation.',
-  },
-  {
-    q: 'Which payment methods do you accept?',
-    a: 'We accept USDT (BEP-20 / TRC-20) and other major cryptocurrencies.',
-  },
-  {
-    q: 'Is there a replacement guarantee?',
-    a: 'Yes. Any initial access issue upon delivery is covered by our prompt replacement policy.',
-  },
-  {
-    q: 'Do I need to share my Facebook password?',
-    a: 'Never. We deliver Business Managers securely through official admin invite links.',
-  },
-  {
-    q: 'Can I request bulk pricing or custom agency terms?',
-    a: 'Yes. Contact @ulakadsagency on Telegram or iboprofen59 on WeChat for volume discounts.',
-  },
-]
