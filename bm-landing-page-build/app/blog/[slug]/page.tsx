@@ -2,8 +2,8 @@ import React from 'react'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { Navbar } from '@/components/navbar'
-import { Footer } from '@/components/footer'
+import { Navbar } from '@/components/ui/navbar'
+import { Footer } from '@/components/ui/footer'
 import { SEO_ARTICLES, SITE_CONFIG } from '@/lib/site-data'
 
 type Props = {
