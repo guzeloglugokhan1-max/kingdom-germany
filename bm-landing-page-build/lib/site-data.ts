@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   telegram: 'https://t.me/ulakadsagency',
   supportTelegram: 'https://t.me/JhonTheAdvertiser',
   wechat: 'iboprofen59',
-  promoVideoUrl: 'https://www.dailymotion.com/embed/video/xc7a13u',
+  promoVideoUrl: 'https://geo.dailymotion.com/player.html?video=xc7a13u',
 }
 
 export const PARTNERS = [
