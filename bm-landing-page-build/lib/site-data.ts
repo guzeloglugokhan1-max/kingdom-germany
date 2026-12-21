@@ -195,6 +195,7 @@ export const SEO_ARTICLES = [
     title: 'Buy FB BM: Complete Buyer Guide for Media Buyers & Agencies',
     category: 'Buyer Guide',
     readTime: '8 min read',
+    tags: ['buy fb bm', 'fb business manager', 'meta bm guide', 'verified bm'],
     excerpt:
       'Buy FB BM assets without risking your scaling pipeline. Learn how to verify slot capacity, handover safety, and asset health before ordering.',
     paragraphs: [
@@ -209,6 +210,7 @@ export const SEO_ARTICLES = [
     title: 'Buy Business Manager Accounts Built for High-Limit Scaling',
     category: 'Scaling Strategy',
     readTime: '7 min read',
+    tags: ['buy business manager', 'bm50', 'bm100', 'bm2500', 'scaling'],
     excerpt:
       'Discover why agencies buy Business Manager tiers like BM50, BM100, and BM2500 to eliminate spending bottlenecks and protect conversion data.',
     paragraphs: [
@@ -223,6 +225,7 @@ export const SEO_ARTICLES = [
     title: 'Buy Facebook Business Manager Safely: 48-Hour Security Checklist',
     category: 'Security',
     readTime: '6 min read',
+    tags: ['buy facebook business manager', 'bm security', '2fa setup', 'warm-up'],
     excerpt:
       'Protect your investment after you buy Facebook Business Manager accounts with this step-by-step onboarding, 2FA, and billing protocol.',
     paragraphs: [
@@ -237,6 +240,7 @@ export const SEO_ARTICLES = [
     title: 'Buy Verified Facebook Business Manager vs Unverified: What Matters',
     category: 'Comparison',
     readTime: '7 min read',
+    tags: ['buy verified facebook business manager', 'verified bm', 'agency bm'],
     excerpt:
       'Understand the real operational differences when you buy verified Facebook Business Manager accounts versus standard unverified setups.',
     paragraphs: [
@@ -251,6 +255,7 @@ export const SEO_ARTICLES = [
     title: 'Buy FB BM Comparison: BM5 vs BM10 vs BM50 vs BM100 vs BM2500',
     category: 'Comparison',
     readTime: '6 min read',
+    tags: ['buy fb bm', 'bm5 vs bm50', 'bm10', 'bm2500 comparison'],
     excerpt:
       'A practical breakdown of slot capacity, team workflows, and scaling potential across every tier before you buy FB BM packages.',
     paragraphs: [
@@ -265,6 +270,7 @@ export const SEO_ARTICLES = [
     title: 'Buy Business Manager for E-Commerce: Multi-Pixel & Domain Architecture',
     category: 'E-Commerce',
     readTime: '7 min read',
+    tags: ['buy business manager', 'ecommerce ads', 'multi-pixel', 'shopify'],
     excerpt:
       'How DTC and Shopify brands buy Business Manager setups to protect pixel learning data, catalogs, and peak-season ad delivery.',
     paragraphs: [
@@ -279,6 +285,7 @@ export const SEO_ARTICLES = [
     title: 'Buy Verified Facebook Business Manager: 7 Common Mistakes to Avoid',
     category: 'Best Practices',
     readTime: '6 min read',
+    tags: ['buy verified facebook business manager', 'bm tips', 'account safety'],
     excerpt:
       'Avoid the most expensive onboarding errors buyers make after they buy verified Facebook Business Manager accounts for paid acquisition.',
     paragraphs: [
