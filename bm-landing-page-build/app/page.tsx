@@ -265,10 +265,17 @@ export default function Page() {
     className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
   >
     Contact Now
+  <div className="mt-8 flex flex-col gap-2.5 sm:flex-row">
+  <OrderButton slug={pkg.slug} name={pkg.name} />
+  <a
+    href={SITE_CONFIG.telegram}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="w-full rounded-xl border border-[#D4AF37]/50 bg-[#D4AF37]/10 py-3.5 text-center text-sm font-bold text-[#FFD700] transition hover:bg-[#D4AF37] hover:text-black"
+  >
+    Contact Now
   </a>
 </div>
-                  Order {pkg.name} Now
-                </a>
               </div>
             ))}
           </div>
