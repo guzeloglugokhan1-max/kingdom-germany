@@ -52,15 +52,17 @@ export const BM_PACKAGES = [
     name: 'BM5',
     slug: 'bm5',
     limit: '5 Ad Accounts',
-    price: '$199.95',
+    price: '$195.95',
     badge: 'Starter',
-    highlight: false,
-    description: 'Ideal for solo media buyers testing new offers with isolated ad accounts.',
+    image: '/images/bm5.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5559459954',
+    description:
+      'Verified Business Manager 5 ideal for small brands, solo media buyers, and testing winning creatives cleanly.',
     features: [
-      'Verified Business Manager (BM5)',
       '5 Active Ad Account Slots',
-      'Clean History & Ready to Scale',
-      'Fast Delivery via Secure Invite',
+      'Verified Business Status',
+      'Fast Admin Handover',
+      'Clean History & Policy Standing',
       '24/7 Live Support Included',
     ],
   },
@@ -70,13 +72,15 @@ export const BM_PACKAGES = [
     limit: '10 Ad Accounts',
     price: '$299.95',
     badge: 'Popular',
-    highlight: false,
-    description: 'Built for growing e-commerce stores managing multiple winning products.',
+    image: '/images/bm10.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=6441566824',
+    description:
+      'Built for growing e-commerce stores and affiliate marketers needing room to split-test multiple offers.',
     features: [
-      'Verified Business Manager (BM10)',
       '10 Active Ad Account Slots',
-      'High-Trust Setup for Media Buyers',
-      'Instant Replacement Guarantee',
+      'Verified Business Status',
+      'Ready for Scaling Campaigns',
+      'Priority Handover & Setup',
       '24/7 Live Support Included',
     ],
   },
@@ -85,15 +89,17 @@ export const BM_PACKAGES = [
     slug: 'bm50',
     limit: '50 Ad Accounts',
     price: '$699.95',
-    badge: 'Best Value',
-    highlight: true,
-    description: 'Our top choice for performance teams needing multi-pixel scaling power.',
+    badge: 'Agency',
+    image: '/images/bm50.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=4366828466',
+    description:
+      'High-capacity Business Manager engineered for active media buying teams and multi-client ad agencies.',
     features: [
-      'Verified Business Manager (BM50)',
-      '50 Ad Account Slots for Scaling',
-      'Multi-Pixel & Asset Sharing Ready',
-      'Priority Onboarding & Setup',
-      '24/7 Dedicated Account Support',
+      '50 Active Ad Account Slots',
+      'Verified Business Status',
+      'High Trust Score Infrastructure',
+      'Dedicated Onboarding Support',
+      '24/7 Priority Telegram Desk',
     ],
   },
   {
@@ -101,31 +107,35 @@ export const BM_PACKAGES = [
     slug: 'bm100',
     limit: '100 Ad Accounts',
     price: '$999.95',
-    badge: 'Agency',
-    highlight: false,
-    description: 'High-capacity infrastructure designed for multi-client ad agencies.',
+    badge: 'Pro Scale',
+    image: '/images/bm100.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5960029440',
+    description:
+      'Enterprise-grade scaling asset allowing massive parallel campaign testing across regions and niches.',
     features: [
-      'Verified Business Manager (BM100)',
-      '100 Ad Account Slots',
-      'Built for High-Volume Ad Teams',
-      'Flexible Crypto & Wire Payments',
-      '24/7 Priority Telegram Support',
+      '100 Active Ad Account Slots',
+      'Verified Business Status',
+      'Built for Aggressive Scaling',
+      'Priority Replacement Support',
+      '24/7 Dedicated Account Desk',
     ],
   },
   {
     name: 'BM2500',
     slug: 'bm2500',
-    limit: '2,500 Ad Accounts',
-    price: '$4,999.95',
+    limit: '2500 Ad Accounts',
+    price: '$4,999',
     badge: 'Enterprise',
-    highlight: false,
-    description: 'Maximum scaling capacity with dedicated enterprise account management.',
+    image: '/images/bm2500.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=4735623498',
+    description:
+      'Maximum-tier Business Manager designed for global performance agencies and high-spend enterprise desks.',
     features: [
-      'Verified Enterprise BM2500',
-      '2,500 Ad Account Capacity',
-      'Maximum Scaling Infrastructure',
-      'Dedicated Account Manager',
-      'Custom Terms & 24/7 Support',
+      '2500 Active Ad Account Slots',
+      'Top-Tier Verified Status',
+      'Unlimited Scaling Capacity',
+      'White-Glove Handover Process',
+      'Direct VIP Account Manager',
     ],
   },
 ]
@@ -137,6 +147,7 @@ export const WHATSAPP_API_PACKAGES = [
     price: '$195',
     badge: 'Starter',
     image: '/images/wa-2k.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=6015677748',
     description:
       'Verified WhatsApp Business API account ready for automated outreach, customer support, and order notifications.',
     features: [
@@ -154,6 +165,7 @@ export const WHATSAPP_API_PACKAGES = [
     price: '$295',
     badge: 'Popular',
     image: '/images/wa-10k.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5727380002',
     description:
       'Built for scaling e-commerce brands and lead-gen teams sending high-volume campaigns and support updates daily.',
     features: [
@@ -171,6 +183,7 @@ export const WHATSAPP_API_PACKAGES = [
     price: '$495',
     badge: 'Enterprise',
     image: '/images/wa-unlimited.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=6227209079',
     description:
       'Maximum messaging tier with no daily cap for international agencies, call centers, and enterprise automation teams.',
     features: [
@@ -192,6 +205,7 @@ export const MONTHLY_RENTAL_PACKAGES = [
     billing: '/ monthly',
     badge: 'Starter Rental',
     image: '/images/rent-50.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5844886099',
     description:
       'Flexible monthly rental with zero daily spending caps—ideal for growing teams scaling winning offers across multiple ad accounts.',
     features: [
@@ -210,6 +224,7 @@ export const MONTHLY_RENTAL_PACKAGES = [
     billing: '/ monthly',
     badge: 'Best Value',
     image: '/images/rent-100.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5635748294',
     description:
       'Our most popular monthly rental package for active media buying teams and multi-brand performance agencies.',
     features: [
@@ -228,6 +243,7 @@ export const MONTHLY_RENTAL_PACKAGES = [
     billing: '/ monthly',
     badge: 'Agency Scale',
     image: '/images/rent-200.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=4752840989',
     description:
       'High-volume monthly infrastructure engineered for enterprise desks managing large daily budgets and parallel GEOs.',
     features: [
@@ -248,6 +264,7 @@ export const TIKTOK_ADS_PACKAGES = [
     price: '$99',
     badge: 'Verified',
     image: '/images/tiktok-verified.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5700356323',
     description:
       'Advertiser-verified TikTok Ads account prepared for smooth campaign launches, clean billing setup, and e-commerce scaling.',
     features: [
@@ -265,6 +282,7 @@ export const TIKTOK_ADS_PACKAGES = [
     price: '$199',
     badge: 'High Trust',
     image: '/images/tiktok-aged.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=5540711057',
     description:
       'Aged and verified TikTok Ads account carrying prior spend history for higher trust score and stronger campaign stability.',
     features: [
@@ -285,6 +303,7 @@ export const GOOGLE_ADS_PACKAGES = [
     price: '$149',
     badge: 'Verified',
     image: '/images/google-verified.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=6179580697',
     description:
       'Both advertiser and business verified Google Ads account ready for Search, Display, Shopping, and YouTube campaigns.',
     features: [
@@ -302,6 +321,7 @@ export const GOOGLE_ADS_PACKAGES = [
     price: '$295',
     badge: 'High Trust',
     image: '/images/google-aged.png',
+    paymentUrl: 'https://nowpayments.io/payment/?iid=4492862821',
     description:
       'Established, verified Google Ads account with real spending history designed for aggressive scaling and competitive keywords.',
     features: [
@@ -314,7 +334,6 @@ export const GOOGLE_ADS_PACKAGES = [
   },
 ]
 
-// Tüm ürünleri tek yerde birleştirir (NOWPayments API Route için)
 export const ALL_PRODUCTS = [
   ...BM_PACKAGES,
   ...WHATSAPP_API_PACKAGES,
@@ -322,7 +341,6 @@ export const ALL_PRODUCTS = [
   ...TIKTOK_ADS_PACKAGES,
   ...GOOGLE_ADS_PACKAGES,
 ]
-
 export const TESTIMONIALS = [
   {
     name: 'Alex M.',
