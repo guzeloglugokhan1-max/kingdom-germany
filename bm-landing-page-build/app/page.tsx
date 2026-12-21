@@ -553,4 +553,36 @@ export default function Page() {
           <h3 className="text-xs font-bold uppercase tracking-widest text-zinc-500">
             Popular Searches
           </h3>
-          <div className
+          <div className="mt-4 flex flex-wrap justify-center gap-2 text-xs text-zinc-400">
+            {[
+              'buy facebook business manager',
+              'buy fb bm',
+              'verified bm5 for sale',
+              'buy bm10 facebook',
+              'verified bm50 business manager',
+              'agency bm100',
+              'enterprise bm2500',
+              'meta business manager store',
+            ].map((kw) => (
+              <span key={kw} className="rounded border border-zinc-800 bg-[#0B0B0D] px-3 py-1.5">
+                {kw}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+
+      {/* Floating Support */}
+      <a
+        href={SITE_CONFIG.telegram}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#FFD700] px-5 py-3 text-sm font-bold text-black shadow-xl"
+      >
+        24/7 Live Support
+      </a>
+    </div>
+  )
+}
