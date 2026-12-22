@@ -24,7 +24,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="text-zinc-300 transition hover:text-[#FFD700]"
               >
-                Telegram: @ulakadsagency
+                Telegram: @Socialsantana
               </a>
               <a
                 href={SITE_CONFIG.supportTelegram}
@@ -32,7 +32,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="text-zinc-300 transition hover:text-[#FFD700]"
               >
-                Support: @JhonTheAdvertiser
+                Support: @Munirtheadvertiser
               </a>
               <span className="text-zinc-400">WeChat: {SITE_CONFIG.wechat}</span>
             </div>
