@@ -25,6 +25,7 @@ export function FaqSeoSection() {
           <div className="space-y-4">
             {SEO_ARTICLES.map((article) => {
               const isOpen = openArticle === article.slug
+              const tags = (article as { tags?: string[] }).tags || []
               return (
                 <div
                   key={article.slug}
@@ -39,11 +40,19 @@ export function FaqSeoSection() {
                     className="flex w-full items-center justify-between gap-4 p-6 text-left"
                   >
                     <div>
-                      <div className="mb-2 flex items-center gap-3 text-xs text-zinc-400">
+                      <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-zinc-400">
                         <span className="rounded bg-red-950/60 px-2.5 py-0.5 font-medium text-red-200">
                           {article.category}
                         </span>
                         <span>{article.readTime}</span>
+                        {tags.map((tag) => (
+                          <span
+                            key={tag}
+                            className="rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-2.5 py-0.5 text-[11px] font-medium text-[#FFD700]"
+                          >
+                            {tag}
+                          </span>
+                        ))}
                       </div>
                       <h3 className="text-lg font-bold text-white sm:text-xl">{article.title}</h3>
                     </div>
