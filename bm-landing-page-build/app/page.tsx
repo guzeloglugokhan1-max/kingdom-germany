@@ -228,21 +228,19 @@ export default function Page() {
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {BM_PACKAGES.map((pkg) => (
-              <div
+            <div
                 key={pkg.slug}
+                className="group relative flex flex-col justify-between rounded-2xl border border-[#D4AF37]/20 bg-[#0B0F1A]/80 p-6 transition hover:border-[#D4AF37]/60"
+              >
                 {pkg.image && (
-      <div className="mb-4 overflow-hidden rounded-xl border border-[#D4AF37]/20 bg-black/40">
-        <img
-          src={pkg.image}
-          alt={pkg.name}
-          className="h-44 w-full object-cover transition duration-300 group-hover:scale-105"
-        />
-      </div>
-    )}
-                className={`flex flex-col justify-between rounded-2xl border p-8 transition ${
-                  pkg.highlight
-                    ? 'border-[#FFD700] bg-gradient-to-b from-[#171510] to-[#0B0B0D] shadow-2xl shadow-[#D4AF37]/10'
-                    : 'border-zinc-800 bg-[#121216] hover:border-[#D4AF37]/40'
+                  <div className="mb-4 overflow-hidden rounded-xl border border-[#D4AF37]/20 bg-black/40">
+                    <img
+                      src={pkg.image}
+                      alt={pkg.name}
+                      className="h-44 w-full object-cover transition duration-300 group-hover:scale-105"
+                    />
+                  </div>
+                )}
                 }`}
               >
                 <div>
