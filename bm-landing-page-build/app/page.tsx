@@ -8,6 +8,7 @@ import {
   TESTIMONIALS,
   TIKTOK_ADS_PACKAGES,
   WHATSAPP_API_PACKAGES,
+  FAQS,
 } from '@/lib/site-data'
 import { FloatingSupport } from '@/components/ui/floating-support'
 import { Navbar } from '@/components/ui/navbar'
@@ -63,8 +64,34 @@ const ON_PAGE_LINKS = [
 ]
 
 export default function Page() {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        name: 'Buy Business Manager Online',
+        url: 'https://www.buybusinessmanageronline.com',
+        sameAs: ['https://t.me/ulakadsagency'],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: FAQS.map((faq) => ({
+          '@type': 'Question',
+          name: faq.q,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.a,
+          },
+        })),
+      },
+    ],
+  }
   return (
     <div className="min-h-screen bg-[#0B0B0D] text-white selection:bg-[#D4AF37] selection:text-black">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <style>{`
         @keyframes marquee-scroll {
           0% { transform: translateX(0%); }
