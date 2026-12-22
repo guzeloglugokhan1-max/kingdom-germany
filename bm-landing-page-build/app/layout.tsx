@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
+import Script from 'next/script'
 
 export const metadata: Metadata = {
   title: 'Buy Business Manager – Verified & Ready to Scale | BuyBusinessManagerOnline',
@@ -61,6 +62,17 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body className="antialiased bg-[#0B0B0D] text-white">
+        <Script
+       src="https://www.googletagmanager.com/gtm.js?id=GTM-WG49GBNZ"
+       strategy="afterInteractive"
+     />
+     <Script id="google-tag-manager" strategy="afterInteractive">
+       {`
+         window.dataLayer = window.dataLayer || [];
+         function gtag(){dataLayer.push(arguments);}
+         gtag('js', new Date());
+       `}
+     </Script>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
