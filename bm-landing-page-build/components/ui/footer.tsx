@@ -14,8 +14,8 @@ export function Footer() {
               <span className="text-white/90">Online</span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-zinc-500">
-              Verified Meta Business Managers (BM5–BM2500) built for media buyers, e-commerce
-              teams, and performance agencies scaling worldwide.
+              Verified Meta Business Managers (BM5–BM2500), rental ad accounts, WhatsApp API,
+              TikTok Ads, and Google Ads infrastructure for scaling teams worldwide.
             </p>
             <div className="mt-5 flex flex-col gap-1.5 text-sm">
               <a
@@ -40,7 +40,7 @@ export function Footer() {
 
           {/* Packages */}
           <div>
-            <h3 className="text-sm font-bold uppercase tracking-wider text-white">BM Packages</h3>
+            <h3 className="text-sm font-bold uppercase tracking-wider text-white">Packages</h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {BM_PACKAGES.map((pkg) => (
                 <li key={pkg.slug}>
@@ -49,6 +49,26 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+              <li className="pt-2 border-t border-zinc-800/80">
+                <Link href="/#rental-accounts" className="transition hover:text-[#FFD700]">
+                  Monthly Rental Accounts
+                </Link>
+              </li>
+              <li>
+                <Link href="/#whatsapp-api" className="transition hover:text-[#FFD700]">
+                  WhatsApp Business API
+                </Link>
+              </li>
+              <li>
+                <Link href="/#tiktok-ads" className="transition hover:text-[#FFD700]">
+                  TikTok Ads Accounts
+                </Link>
+              </li>
+              <li>
+                <Link href="/#google-ads" className="transition hover:text-[#FFD700]">
+                  Google Ads Accounts
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -111,7 +131,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-zinc-800/80 pt-8 text-xs text-zinc-500 sm:flex-row">
           <p>© {new Date().getFullYear()} BuyBusinessManagerOnline.com. All rights reserved.</p>
-          <p>Fast Delivery • USDT (BEP-20 / TRC-20) • 24/7 Support</p>
+          <p>Fast Delivery • Bank • Crypto • Paypal • Mastercard • ViseCard • Revolut • Sparkasse • 24/7 Support</p>
         </div>
       </div>
     </footer>
