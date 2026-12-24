@@ -33,19 +33,11 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
+        url: '/icon.png',
+        type: 'image/png',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/icon.png',
   },
 }
 
@@ -63,16 +55,16 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body className="antialiased bg-[#0B0B0D] text-white">
         <Script
-       src="https://www.googletagmanager.com/gtm.js?id=GTM-WG49GBNZ"
-       strategy="afterInteractive"
-     />
-     <Script id="google-tag-manager" strategy="afterInteractive">
-       {`
-         window.dataLayer = window.dataLayer || [];
-         function gtag(){dataLayer.push(arguments);}
-         gtag('js', new Date());
-       `}
-     </Script>
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WG49GBNZ"
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag-manager" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          `}
+        </Script>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
